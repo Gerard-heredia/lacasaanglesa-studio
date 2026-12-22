@@ -1,0 +1,16 @@
+{
+  "id": "./index.html",
+  "name": "La Casa Anglesa Studio 2.0",
+  "short_name": "Casa Anglesa",
+  "description": "Gestión de clientes, trabajos, sesiones, revisiones y cobros en el iPhone, sin conexión.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8f6",
+  "theme_color": "#f6f8f6",
+  "lang": "es",
+  "icons": [
+    {"src":"./assets/icon-192.png","type":"image/png","sizes":"192x192","purpose":"any maskable"},
+    {"src":"./assets/icon-512.png","type":"image/png","sizes":"512x512","purpose":"any maskable"}
+  ]
+}
